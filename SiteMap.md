@@ -131,7 +131,7 @@ Disallow: /config
 This isn't fully baked yet, but each sitemap is a nested set of other sitemaps which seem to follow two schema. I've added [get-urlFromSiteMaps] and [get-urlFromUrlSet] to accommodate the two schema. I envision being able to pipe sitemap content to scripts in order to get current data.
 
 > [!NOTE]
-> I went with PowerShell to use on both Windows and Linux as I found it easier to install `pwsh` on linux finding an xml library I liked in Bash.
+> I went with PowerShell to use on both Windows and Linux as I found it easier to install `pwsh` on linux than finding an xml library I liked in Bash. I'm totally open to an alternative approach, but I'm not interested in figuring it out.
 
 If you were to `curl` sitemaps to files, an in line script could look like `./get-urlFromSiteMaps sitemap_pdp-index.xml.gz | xargs ./download-sitemap.sh | xargs wget -P pdp_sitemap/`. 
 
