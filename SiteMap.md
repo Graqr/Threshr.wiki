@@ -1,16 +1,10 @@
----
-Title: Target Corp Site Data
-Date: March 7, 2024
-Author: Jonathan Zollinger
----
-
 # Sitemap
 Some sites are really transparent with their data, documents called `sitemaps` can give some information we want without scraping for it.
 
 ## Robots.txt
 the root domain will sometimes include `robot.txt`, a file instructing search [engines what crawlers are permitted to access](https://developers.google.com/search/docs/crawling-indexing/robots/intro).
 
-<details><summary><a href="https://target.com/robots.txt">target.com/robots.txt</a> </summary>
+<details><summary>Example from <a href="https://target.com/robots.txt">target.com/robots.txt</a></summary>
 
 ```sh 
 Sitemap: https://www.target.com/sitemap_keywords-index.xml.gz
